@@ -47,7 +47,7 @@ const TRANSLATIONS: Record<Language, Record<string, string>> = {
     brandSub: 'Courses open to everyone',
     navBrowse: 'Browse courses and events',
     title: 'Oxford Lifelong Learning',
-    subtitle: 'Find a course that fits your life',
+    subtitle: 'Find your next academic adventure',
     heroBody:
       'Learn something new with the University of Oxford. Whether you want to build skills for work, earn a qualification, or explore a subject you love, we have a course for you.',
     startQuiz: 'Take the course finder quiz',
@@ -114,11 +114,11 @@ const TRANSLATIONS: Record<Language, Record<string, string>> = {
     showingSingleSuffix: 'course',
     bodleyTitle: 'Sir Thomas Bodley',
     bodleyRole: 'Founder of the Bodleian Library',
-    coachStep1: 'Welcome! To get started, what are you hoping to get out of a course?',
-    coachStep2: 'Everyone has a different schedule. How much time can you set aside to study?',
-    coachStep3: 'What time of day usually works best for you to learn?',
-    coachStep4: 'Would you prefer to study in Oxford, online, or a mix of both?',
-    coachStep5: 'Finally, which subjects interest you most? Pick as many as you like.',
+    coachStep1: 'Ah, a seeker of knowledge! Pray, tell me, what is the grand purpose of your quest?',
+    coachStep2: 'Time is the rarest volume in my library. How much of it may we borrow for your studies?',
+    coachStep3: 'The sun and moon both witness our labours. When does your mind shine brightest?',
+    coachStep4: 'In my day, we had only parchment and ink! How do you wish to receive your wisdom?',
+    coachStep5: 'A vast garden of disciplines! Which of these blooms shall we pluck for your bouquet?',
     footerBlurb:
       'We offer over 1,000 courses each year, both in Oxford and online, welcoming adult learners from all backgrounds.',
     copyright: '© 2026 University of Oxford. All rights reserved.'
@@ -128,7 +128,7 @@ const TRANSLATIONS: Record<Language, Record<string, string>> = {
     brandSub: 'Cursos abiertos a todo el mundo',
     navBrowse: 'Explorar cursos y eventos',
     title: 'Aprendizaje Permanente en Oxford',
-    subtitle: 'Encuentra un curso que se adapte a tu vida',
+    subtitle: 'Encuentra tu próxima aventura académica',
     heroBody:
       'Aprende algo nuevo con la Universidad de Oxford. Ya sea para mejorar en tu trabajo, obtener un título o explorar un tema que te apasiona, tenemos un curso para ti.',
     startQuiz: 'Hacer el cuestionario de cursos',
@@ -195,11 +195,11 @@ const TRANSLATIONS: Record<Language, Record<string, string>> = {
     showingSingleSuffix: 'curso',
     bodleyTitle: 'Sir Thomas Bodley',
     bodleyRole: 'Fundador de la Biblioteca Bodleiana',
-    coachStep1: '¡Bienvenido! Para empezar, ¿qué esperas conseguir con un curso?',
-    coachStep2: 'Cada persona tiene un ritmo distinto. ¿Cuánto tiempo puedes dedicar al estudio?',
-    coachStep3: '¿Qué momento del día te viene mejor para aprender?',
-    coachStep4: '¿Prefieres estudiar en Oxford, en línea o una combinación de ambos?',
-    coachStep5: 'Por último, ¿qué materias te interesan más? Elige todas las que quieras.',
+    coachStep1: '¡Ah, un buscador de sabiduría! Dime, pues, ¿cuál es el noble propósito de tu aventura?',
+    coachStep2: 'El tiempo es el tomo más preciado de mi biblioteca. ¿Cuánto podemos tomar prestado para tus estudios?',
+    coachStep3: 'El sol y la luna son testigos de nuestros afanes. ¿Cuándo brilla más tu ingenio?',
+    coachStep4: '¡En mis tiempos solo teníamos pergamino y tinta! ¿Cómo deseas recibir tu saber?',
+    coachStep5: '¡Un vasto jardín de disciplinas! ¿Cuál de estas flores elegiremos para tu ramillete?',
     footerBlurb:
       'Ofrecemos más de 1,000 cursos al año, tanto en Oxford como en línea, abiertos a personas adultas de todo tipo de trayectorias.',
     copyright: '© 2026 Universidad de Oxford. Todos los derechos reservados.'
@@ -209,7 +209,7 @@ const TRANSLATIONS: Record<Language, Record<string, string>> = {
     brandSub: 'Des cours ouverts à tous',
     navBrowse: 'Parcourir les cours et événements',
     title: 'Formation Continue à Oxford',
-    subtitle: 'Trouvez un cours adapté à votre rythme de vie',
+    subtitle: 'Trouvez votre prochaine aventure académique',
     heroBody:
       'Apprenez quelque chose de nouveau avec l’Université d’Oxford. Que vous souhaitiez progresser au travail, obtenir un diplôme ou explorer une passion, nous avons un cours pour vous.',
     startQuiz: 'Faire le questionnaire d’orientation',
@@ -276,11 +276,11 @@ const TRANSLATIONS: Record<Language, Record<string, string>> = {
     showingSingleSuffix: 'cours',
     bodleyTitle: 'Sir Thomas Bodley',
     bodleyRole: 'Fondateur de la Bibliothèque Bodléienne',
-    coachStep1: 'Bienvenue ! Pour commencer, qu’attendez-vous principalement d’un cours ?',
-    coachStep2: 'Chacun a un emploi du temps différent. Combien de temps pouvez-vous consacrer aux études ?',
-    coachStep3: 'À quel moment de la journée préférez-vous apprendre ?',
-    coachStep4: 'Préférez-vous étudier à Oxford, en ligne ou un mélange des deux ?',
-    coachStep5: 'Enfin, quelles disciplines vous intéressent le plus ? Choisissez-en autant que vous voulez.',
+    coachStep1: 'Ah, un chercheur de savoir ! Dites-moi donc, quel est le noble dessein de votre quête ?',
+    coachStep2: 'Le temps est le plus rare des volumes de ma bibliothèque. Combien en prêterons-nous à vos études ?',
+    coachStep3: 'Le soleil et la lune observent nos labeurs. À quelle heure votre esprit brille-t-il le plus ?',
+    coachStep4: 'À mon époque, nous n’avions que parchemin et encre ! Comment souhaitez-vous recevoir votre sagesse ?',
+    coachStep5: 'Quel vaste jardin de disciplines ! Laquelle de ces fleurs cueillerons-nous pour votre bouquet ?',
     footerBlurb:
       'Nous proposons plus de 1 000 cours par an, à Oxford et en ligne, ouverts aux apprenants adultes de tous horizons.',
     copyright: '© 2026 Université d’Oxford. Tous droits réservés.'
@@ -290,7 +290,7 @@ const TRANSLATIONS: Record<Language, Record<string, string>> = {
     brandSub: '面向所有人的开放课程',
     navBrowse: '浏览全部课程与活动',
     title: '牛津终身学习',
-    subtitle: '找到适合您生活节奏的课程',
+    subtitle: '寻找您的下一个学术冒险',
     heroBody:
       '与牛津大学一起学习新知。无论您希望提升职场技能、获得学历认证，还是探索个人兴趣，我们都有适合您的课程。',
     startQuiz: '参加选课匹配测试',
@@ -354,11 +354,11 @@ const TRANSLATIONS: Record<Language, Record<string, string>> = {
     showingSingleSuffix: '门课程',
     bodleyTitle: '托马斯·博德利爵士',
     bodleyRole: '博德利图书馆创始人',
-    coachStep1: '您好！首先请告诉我们，您参加课程最主要的目的是什么？',
-    coachStep2: '每个人的日程安排都不同。您能抽出多少时间来学习？',
-    coachStep3: '一天中的哪个时段最适合您安排学习？',
-    coachStep4: '您更希望在牛津线下上课、在线学习，还是两者结合？',
-    coachStep5: '最后，您对哪些学科最感兴趣？可以多选。',
+    coachStep1: '啊，一位求知若渴的旅人！请讲讲，您此番求学所为何愿？',
+    coachStep2: '光阴是我藏书阁中最珍稀的典籍，您可愿借出多少时日研习？',
+    coachStep3: '日月皆为治学作证，您的才思在何时最为闪耀？',
+    coachStep4: '在我的年代，唯有羊皮纸与墨水相伴！您希望以何种方式汲取智慧？',
+    coachStep5: '好一座百花齐放的学问花园！我们要为您的花束采撷哪几枝？',
     footerBlurb:
       '我们每年在牛津本地及线上开设超过 1,000 门课程，欢迎来自不同背景的成年学习者加入。',
     copyright: '© 2026 牛津大学。保留所有权利。'
@@ -482,6 +482,58 @@ const EMPTY_FILTERS: FilterState = {
   duration: ''
 };
 
+const FAVORITES_STORAGE_KEY = 'oxford_favorites';
+const FAVORITES_TTL_MS = 24 * 60 * 60 * 1000; // 1 day in milliseconds
+
+interface StoredFavorites {
+  items: string[];
+  expiresAt: number;
+}
+
+function readValidFavorites(): StoredFavorites | null {
+  try {
+    const raw = localStorage.getItem(FAVORITES_STORAGE_KEY);
+    if (!raw) return null;
+
+    const parsed = JSON.parse(raw);
+
+    // Handle legacy array format by assigning a 1-day expiry or clearing if empty
+    if (Array.isArray(parsed)) {
+      if (parsed.length === 0) {
+        localStorage.removeItem(FAVORITES_STORAGE_KEY);
+        return null;
+      }
+      const migrated: StoredFavorites = {
+        items: parsed.filter((id): id is string => typeof id === 'string'),
+        expiresAt: Date.now() + FAVORITES_TTL_MS
+      };
+      localStorage.setItem(FAVORITES_STORAGE_KEY, JSON.stringify(migrated));
+      return migrated;
+    }
+
+    if (
+      parsed &&
+      Array.isArray(parsed.items) &&
+      typeof parsed.expiresAt === 'number'
+    ) {
+      if (Date.now() >= parsed.expiresAt || parsed.items.length === 0) {
+        localStorage.removeItem(FAVORITES_STORAGE_KEY);
+        return null;
+      }
+      return {
+        items: parsed.items.filter((id: unknown): id is string => typeof id === 'string'),
+        expiresAt: parsed.expiresAt
+      };
+    }
+
+    localStorage.removeItem(FAVORITES_STORAGE_KEY);
+    return null;
+  } catch {
+    localStorage.removeItem(FAVORITES_STORAGE_KEY);
+    return null;
+  }
+}
+
 export default function App() {
   const [lang, setLang] = useState<Language>('en');
   const [view, setView] = useState<'home' | 'quiz' | 'calculating' | 'results' | 'all' | 'favorites'>('home');
@@ -492,10 +544,9 @@ export default function App() {
   const [searchInput, setSearchInput] = useState('');
   const [searchTerm, setSearchTerm] = useState('');
 
-  // Favorites and Filters
+  // Favorites and Filters (1-day TTL in localStorage)
   const [favorites, setFavorites] = useState<string[]>(() => {
-    const saved = localStorage.getItem('oxford_favorites');
-    return saved ? JSON.parse(saved) : [];
+    return readValidFavorites()?.items ?? [];
   });
   const [visibleCount, setVisibleCount] = useState(8);
   const [filters, setFilters] = useState<FilterState>(EMPTY_FILTERS);
@@ -504,7 +555,37 @@ export default function App() {
   const t = TRANSLATIONS[lang];
 
   useEffect(() => {
-    localStorage.setItem('oxford_favorites', JSON.stringify(favorites));
+    if (favorites.length === 0) {
+      localStorage.removeItem(FAVORITES_STORAGE_KEY);
+      return;
+    }
+
+    const expiresAt = Date.now() + FAVORITES_TTL_MS;
+    const payload: StoredFavorites = { items: favorites, expiresAt };
+    localStorage.setItem(FAVORITES_STORAGE_KEY, JSON.stringify(payload));
+
+    const purgeIfExpired = () => {
+      const current = readValidFavorites();
+      if (!current) {
+        setFavorites([]);
+      }
+    };
+
+    const timer = window.setTimeout(purgeIfExpired, FAVORITES_TTL_MS);
+    const handleVisibilityOrFocus = () => {
+      if (document.visibilityState === 'visible') {
+        purgeIfExpired();
+      }
+    };
+
+    window.addEventListener('focus', handleVisibilityOrFocus);
+    document.addEventListener('visibilitychange', handleVisibilityOrFocus);
+
+    return () => {
+      window.clearTimeout(timer);
+      window.removeEventListener('focus', handleVisibilityOrFocus);
+      document.removeEventListener('visibilitychange', handleVisibilityOrFocus);
+    };
   }, [favorites]);
 
   useEffect(() => {
