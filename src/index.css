@@ -3,8 +3,8 @@
 
 @theme {
   --font-sans: "Fira Sans", Arial, sans-serif;
-  --color-primary: #4737ff;
-  --color-soft: #f5f4ff;
+  --color-primary: #000000;
+  --color-soft: #f2f2f2;
 }
 
 @layer base {
@@ -15,32 +15,39 @@
 
 @layer components {
   .btn-primary {
-    @apply bg-primary text-white min-h-[56px] px-6 py-2 min-w-[220px] text-xl font-bold transition-all hover:opacity-90 active:scale-95 disabled:opacity-45 disabled:cursor-not-allowed;
+    @apply bg-primary text-white border-2 border-primary min-h-[52px] px-6 py-2 min-w-[200px] text-lg font-bold transition-colors hover:bg-white hover:text-primary active:translate-y-px disabled:opacity-40 disabled:cursor-not-allowed disabled:hover:bg-primary disabled:hover:text-white cursor-pointer;
+  }
+
+  .btn-secondary {
+    @apply bg-white text-primary border-2 border-primary min-h-[52px] px-6 py-2 text-lg font-bold transition-colors hover:bg-primary hover:text-white active:translate-y-px cursor-pointer;
   }
 
   .logo-mark {
-    @apply w-11 h-11 border-2 border-primary;
-    background: linear-gradient(135deg, #d7d2ff 30%, #ffffff 30%);
+    @apply w-11 h-11 border-2 border-primary shrink-0;
+    background: linear-gradient(135deg, #d4d4d4 35%, #ffffff 35%);
   }
 
   .simple-card {
-    @apply border-2 border-primary min-h-[130px] flex items-center justify-center text-center p-3 text-2xl font-semibold bg-soft;
+    @apply border-2 border-primary min-h-[120px] flex items-center justify-center text-center p-4 text-xl font-semibold bg-soft hover:bg-primary hover:text-white transition-colors;
+    box-shadow: 4px 4px 0 #000000;
   }
 
   .quiz-icon {
-    @apply w-[72px] h-[72px] border-2 border-primary bg-white;
+    @apply w-[56px] h-[56px] border-2 border-primary bg-white flex items-center justify-center shrink-0;
   }
 
   .quiz-close {
-    @apply w-[76px] h-[76px] border-2 border-primary bg-white text-primary text-5xl leading-none transition-colors hover:bg-soft;
+    @apply w-[56px] h-[56px] border-2 border-primary bg-white text-primary text-2xl font-bold leading-none transition-colors hover:bg-primary hover:text-white flex items-center justify-center ml-auto cursor-pointer;
   }
 
   .quote-box {
-    @apply border-[16px] border-primary bg-white p-[18px];
+    @apply border-4 border-primary bg-white p-6;
+    box-shadow: 6px 6px 0 #000000;
   }
 
   .option-btn {
-    @apply w-full border-2 border-[#7f75ff] bg-white text-primary text-left grid grid-cols-[74px_1fr] gap-[18px] items-center p-4 transition-all hover:bg-soft;
+    @apply w-full border-2 border-primary bg-white text-primary text-left grid grid-cols-[56px_1fr] gap-4 items-center p-4 transition-colors hover:bg-soft cursor-pointer;
+    box-shadow: 4px 4px 0 #000000;
   }
 
   .option-btn.selected {
@@ -48,15 +55,20 @@
   }
 
   .option-label {
-    @apply w-14 h-14 border-[6px] border-primary flex items-center justify-center text-[34px] font-bold;
+    @apply w-12 h-12 border-4 border-primary flex items-center justify-center text-2xl font-bold shrink-0;
   }
 
   .option-btn.selected .option-label {
     @apply border-white;
   }
 
+  .option-text {
+    @apply text-lg md:text-xl font-semibold leading-snug;
+  }
+
   .subject-option {
-    @apply border-2 border-[#7f75ff] text-primary bg-white min-h-[98px] text-[34px] font-semibold p-4 transition-all hover:bg-soft;
+    @apply border-2 border-primary text-primary bg-white min-h-[88px] text-lg md:text-xl font-semibold p-4 transition-colors hover:bg-soft text-left flex items-center justify-between gap-3 cursor-pointer;
+    box-shadow: 4px 4px 0 #000000;
   }
 
   .subject-option.selected {
@@ -64,15 +76,16 @@
   }
 
   .recommendation-card {
-    @apply border-2 border-primary bg-soft overflow-hidden;
+    @apply border-2 border-primary bg-soft overflow-hidden transition-transform hover:-translate-y-0.5;
+    box-shadow: 4px 4px 0 #000000;
   }
 
   .recommendation-image {
-    @apply h-[120px] border-b-2 border-primary bg-white flex items-center justify-center;
+    @apply h-[140px] border-b-2 border-primary bg-white flex items-center justify-center;
   }
 
   .site-header {
-    @apply flex justify-between items-center px-10 py-4 border-b border-primary;
+    @apply flex justify-between items-center px-6 lg:px-10 py-4 border-b-2 border-primary;
   }
 
   .logo-block {
@@ -80,11 +93,11 @@
   }
 
   .logo-title {
-    @apply font-bold text-lg leading-tight;
+    @apply font-bold text-base sm:text-lg leading-tight;
   }
 
   .logo-sub {
-    @apply text-xs opacity-70;
+    @apply text-xs text-black/70;
   }
 
   .site-nav {
@@ -92,15 +105,15 @@
   }
 
   .hero-banner {
-    @apply py-20 px-5 text-center;
+    @apply py-16 md:py-20 px-5 text-center border-b-2 border-primary;
   }
 
   .promo-strip {
-    @apply bg-primary text-white py-10 px-5 text-center;
+    @apply bg-primary text-white py-10 px-5 text-center border-b-2 border-primary;
   }
 
   .quiz-header {
-    @apply flex items-center gap-4 px-10 py-5 border-b border-primary;
+    @apply flex items-center gap-4 px-6 lg:px-10 py-4 border-b-2 border-primary bg-white;
   }
 
   .quiz-title {
@@ -108,27 +121,27 @@
   }
 
   .quiz-step {
-    @apply text-xs opacity-70;
+    @apply text-xs text-black/70 font-semibold;
   }
 
   .quiz-layout {
-    @apply grid grid-cols-1 lg:grid-cols-[350px_1fr] min-h-[calc(100vh-120px)];
+    @apply grid grid-cols-1 lg:grid-cols-[340px_1fr] min-h-[calc(100vh-140px)];
   }
 
   .quiz-quote {
-    @apply bg-soft p-10 border-r border-primary hidden lg:block;
+    @apply bg-soft p-8 lg:p-10 border-b-2 lg:border-b-0 lg:border-r-2 border-primary;
   }
 
   .quiz-question {
-    @apply p-8 lg:p-20;
+    @apply p-6 sm:p-10 lg:p-16;
   }
 
   .quiz-options {
-    @apply grid grid-cols-1 md:grid-cols-2 gap-[18px];
+    @apply grid grid-cols-1 md:grid-cols-2 gap-4;
   }
 
   .subject-grid {
-    @apply grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-[18px];
+    @apply grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4;
   }
 
   .quote-author {
@@ -136,15 +149,24 @@
   }
 
   .quote-role {
-    @apply text-xs uppercase tracking-wider opacity-60 font-bold;
+    @apply text-xs uppercase tracking-wider text-black/60 font-bold;
   }
 
   .quote-text {
-    @apply font-bold text-xl italic leading-relaxed;
+    @apply font-bold text-lg italic leading-relaxed;
   }
 
   .site-footer {
-    @apply bg-soft p-10 lg:p-20 border-t border-primary mt-20;
+    @apply bg-soft p-8 lg:p-16 border-t-2 border-primary mt-16;
+  }
+
+  .modal-overlay {
+    @apply fixed inset-0 z-[100] flex items-center justify-center p-4 bg-black/60;
+  }
+
+  .modal-container {
+    @apply relative z-10 w-full max-w-4xl max-h-[90vh] overflow-y-auto bg-white border-2 border-primary;
+    box-shadow: 8px 8px 0 #000000;
   }
 }
 
@@ -158,5 +180,5 @@
 }
 
 ::-webkit-scrollbar-thumb {
-  @apply bg-primary rounded-full border-2 border-soft;
+  @apply bg-primary border-2 border-soft;
 }
